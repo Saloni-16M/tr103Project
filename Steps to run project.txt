@@ -1,0 +1,21 @@
+Step 1 :- Activate virtual Envrionment
+Command >>  .\myenv\Scripts\activate
+
+Step 2 :- Move to project directory then run below command 
+Command >> > cd '.\Flask Deployed App\'
+S C:\Users\HP\OneDrive\Desktop\DRDO MAJOR PROJECT\Flask Deployed App>   // you can see at last directory name
+
+then run below command
+
+Command >> python app.py
+
+
+if you want to run the project by yourself goto dekstop 
+then right click on folder then open with visual studio code similar screen will appear 
+then 
+
+From vscode navbar 
+Click on Terminal then >> new terminal
+
+
+AT Contact us page you guys can have your image email or photo okay.....
